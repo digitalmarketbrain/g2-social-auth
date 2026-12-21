@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://zxwaxylnqsahbmrbdhkh.supabase.co; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>G2 Social Manager | Autorização</title>
+<link rel="stylesheet" href="./app.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main class="panel">
+<header><div class="brand">G2</div><span class="tag">ACESSO RESTRITO</span></header>
+<h1>G2 Social Manager</h1>
+<p>Autorize a conexão com o ChatGPT para administrar a integração de redes sociais da G2.</p>
+<div id="message" class="message" role="status" aria-live="polite">Verificando solicitação…</div>
+<form id="login" hidden>
+<label for="email">E-mail autorizado na G2</label>
+<input id="email" type="email" autocomplete="email" required maxlength="254">
+<button type="submit" id="send">Enviar link de confirmação</button>
+<small>O Supabase envia o link de acesso. Abra-o neste mesmo navegador e nesta mesma aba. Nunca informe sua senha nesta página.</small>
+</form>
+<section id="consent" hidden>
+<h2>Confirmar acesso</h2>
+<dl><dt>Aplicativo solicitante</dt><dd id="client"></dd><dt>Permissões solicitadas</dt><dd id="scopes"></dd><dt>Destino</dt><dd id="destination"></dd></dl>
+<p>Este ambiente está em fase de teste e não permite publicação ou alterações nos perfis.</p>
+<div class="actions"><button id="allow" type="button">Autorizar acesso</button><button id="deny" class="secondary" type="button">Recusar</button></div>
+</section>
+<footer>Autorização por Supabase Auth. Nenhuma senha é solicitada ou armazenada nesta página.</footer>
+</main>
+</body>
+</html>
